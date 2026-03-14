@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Image Change Example</title>
+</head>
+
+<body>
+
+<h1>Image Change Example</h1>
+
+<img id="myImage"
+     <img src="C:\Users\priya\OneDrive\Pictures\photo.jpg ";
+     width="300"
+     onmouseover="changeImage()"
+     onmouseout="normalImage()">
+
+<script>
+function changeImage() {
+  document.getElementById("myImage").src = "C:\Users\priya\OneDrive\Pictures\photo.jpg ";
+}
+
+function normalImage() {
+  document.getElementById("myImage").src ="C:\Users\priya\OneDrive\Pictures\photov.jpg";
+}
+</script>
+
+</body>
+</html>

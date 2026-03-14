@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>GST Calculator</title>
+<script>
+function gst(){
+let amount = prompt("Enter Amount");
+let rate = prompt("Enter GST Rate");
+
+let gst = (amount * rate) / 100;
+let total = Number(amount) + Number(gst);
+
+alert("GST = " + gst + "\nTotal Amount = " + total);
+}
+</script>
+</head>
+
+<body>
+
+<button onclick="gst()">Calculate GST</button>
+
+</body>
+</html>

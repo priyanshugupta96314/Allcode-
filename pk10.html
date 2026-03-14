@@ -1,0 +1,261 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Anniversary Didi & Jija ji</title><style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(120deg,#ff758c,#ff7eb3);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* Surprise Screen */
+
+#startScreen{
+position:fixed;
+width:100%;
+height:100%;
+background:#ff4e75;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+z-index:10;
+}
+
+#startScreen button{
+padding:15px 30px;
+font-size:20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+/* Glow Title */
+
+header h1{
+font-size:45px;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{ text-shadow:0 0 10px white;}
+to{ text-shadow:0 0 30px yellow;}
+}
+
+header{
+padding:60px 20px;
+}
+
+/* Slider */
+
+.slider{
+width:85%;
+max-width:700px;
+margin:30px auto;
+overflow:hidden;
+border-radius:20px;
+box-shadow:0 15px 40px rgba(0,0,0,0.4);
+}
+
+.slides{
+display:flex;
+width:500%;
+animation:slide 18s infinite;
+}
+
+.slides img{
+width:100%;
+cursor:pointer;
+transition:transform 0.5s;
+}
+
+.slides img:hover{
+transform:scale(1.05);
+}
+
+@keyframes slide{
+
+0%{margin-left:0}
+20%{margin-left:0}
+
+25%{margin-left:-100%}
+40%{margin-left:-100%}
+
+45%{margin-left:-200%}
+60%{margin-left:-200%}
+
+65%{margin-left:-300%}
+80%{margin-left:-300%}
+
+85%{margin-left:-400%}
+100%{margin-left:-400%}
+
+}
+
+/* Section */
+
+.section{
+padding:40px 20px;
+max-width:800px;
+margin:auto;
+line-height:1.8;
+font-size:18px;
+}
+
+/* Shayari */
+
+.shayari{
+background:white;
+color:#444;
+padding:40px;
+margin:40px auto;
+width:80%;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Floating Hearts */
+
+.heart{
+position:fixed;
+bottom:-20px;
+font-size:20px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0)}
+100%{transform:translateY(-100vh)}
+}
+
+/* Full Screen Image */
+
+#viewer{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:black;
+display:none;
+justify-content:center;
+align-items:center;
+z-index:20;
+}
+
+#viewer img{
+max-width:90%;
+max-height:90%;
+}
+
+</style></head><body><!-- Surprise Screen --><div id="startScreen"><h1>❤️ A Special Surprise ❤️</h1><h2>For Didi & Jija ji</h2>
+  <h2>made by priyanshu gupta </h2>
+  <button onclick="start()">Click For Surprise</button>
+
+</div><!-- Music -->
+  <audio controls autoplay loop>
+  <source src="https://raw.githubusercontent.com/Saurabhbhau/valentine-website/main/Tu%20Nazm%20Nazm%20Sa%20Mere%20Song%20%20Nazm%20Nazm%20Song%20%20WhatsApp%20status%20%20Status%20(1).mp3" type="audio/mp3">
+</audio>
+  <header><h1>Happy Marriage Anniversary ❤️</h1><h2>Didi ❤️ Jija ji</h2><p>Two beautiful hearts, one beautiful journey.</p></header><h2>Beautiful Memories</h2><div class="slider"><div class="slides"><img src="https://i.ibb.co/TxJPbmxp/IMG-20260307-WA0000.jpg"><img src="https://i.ibb.co/mV6DFVW2/IMG-20260307-WA0002.jpg"><img src="https://i.ibb.co/xStv77by/IMG-20260307-WA0001.jpg"><img src="https://i.ibb.co/Psd0JDkw/IMG-20260307-WA0003.jpg"><img src="https://i.ibb.co/p6XCTz6s/IMG-20260307-WA0005.jpg"> 
+  </div></div><div class="section"><h2>Anniversary Wishes</h2><p>Archana di & Vishnu Jiju,
+
+Aap dono ka pyaar ek khoobsurat safar hai jisme har din ek nayi khushi aur har pal ek nayi muskaan hoti hai.
+
+Bhagwan kare aap dono ki zindagi hamesha pyaar aur khushiyon se bhari rahe.
+
+Happy Wedding Anniversary ❤️
+
+</p></div><div class="shayari"><h2>Romantic Shayari</h2><p>Do dil mile aur ek kahani ban gayi,
+pyaar ki har muskaan zindagani ban gayi.
+
+Har saal aata rahe ye pyara sa din ❤️
+  <br><br>
+
+Saath ho to zindagi haseen lagti hai,
+har khushi aur bhi kareeb lagti hai.
+
+Aap dono ka pyaar hamesha aise hi rahe,
+ye dua har anniversary par dil se nikalti hai. 💖
+
+</p><h3>Wishing You Endless Love & Happiness ❤️</h3>
+
+
+</p></div><div id="viewer" onclick="closeViewer()">
+<img id="viewerImg">
+</div><script>
+
+function start(){
+
+document.getElementById("startScreen").style.display="none";
+
+document.getElementById("music").play();
+
+fireworks();
+
+}
+
+/* Floating Hearts */
+
+setInterval(function(){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=Math.random()*20+10+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{heart.remove()},6000);
+
+},500);
+
+/* Fullscreen Image */
+
+document.querySelectorAll(".slides img").forEach(img=>{
+img.onclick=function(){
+document.getElementById("viewer").style.display="flex";
+document.getElementById("viewerImg").src=this.src;
+}
+});
+
+function closeViewer(){
+document.getElementById("viewer").style.display="none";
+}
+
+/* Fireworks */
+
+function fireworks(){
+
+for(let i=0;i<50;i++){
+
+let spark=document.createElement("div");
+
+spark.innerHTML="✨";
+
+spark.style.position="fixed";
+
+spark.style.left=Math.random()*100+"vw";
+
+spark.style.top=Math.random()*100+"vh";
+
+spark.style.fontSize="25px";
+
+document.body.appendChild(spark);
+
+setTimeout(()=>{spark.remove()},2000);
+
+}
+
+}
+
+</script></body>
+</html>

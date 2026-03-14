@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form control </title>
+</head>
+<body bgcolur="aqua" align="center">
+<form style="background-color: gray; width:40%;">
+
+  <!--hgroup tag and italic tag-->
+  <hgroup style="color: aqua;">
+    <i>
+    <h1>hello</h1>
+    <h2> welcome to my</h2>
+    <h3> web page  </h3></i>
+   </hgroup>
+
+   <!--form tag-->
+ <h1> Admission Form</h1>
+ <hr>
+ student Name:<input type="text" name="fname"/> <br>
+ password:  <input type ="password" name="pwd"/> <br>
+
+ <!--checkbox tag-->
+ Hoby : <input type="checkbox" name="movie"> watch movies
+        <input type="checkbox" name="book"> reading book 
+        <input type="checkbox" name="news"> reading news paper
+</br>  
+
+   <!--radio tag-->
+Gender:  <input type="radio" name="gen"> Male 
+         <input type="radio" name="gen"> Femail
+</br> 
+
+ File uplode <input type="file" name="fileuplode"/> <br>
+   <input type="submit" name="register" value="register">
+   <input type="reset" name="reset"  value="reset"/> 
+</br> 
+
+ <img src="C:\Users\priya\OneDrive\Pictures\photov.jpg "height="100px" width="150px"/>
+<!--input type tag-->
+</br>
+ date:
+ <input type="datetime-local"> <br>
+ <input type="date"> <br>
+ time:
+ <input type="time"> <br>
+ <input type="week"> <br> 
+ <input type="email:" name="email" value="email:-"> <br>
+ <input type="phone No" name="phone No" value="phone No:-"> <br>
+ <input type="range"> <br> 
+
+search: <input type="search" name="searchinput"> <br>
+URL:    <input type="URL" name="webaddress"> <br>  
+  i am from<del> sitamarhi </del> <ins> sursand </ins></p>
+
+   <!--kbd tag -->
+  <p>regular text. <kbd>this is inside keyboard text</kbd>.</p> <br> 
+
+
+    <!--lebel tag -->
+  Gender :---------------<br>
+  <lable for="male">male</lable>
+  <input type="radio" name="Gender" id="male"> <br>
+   <lable for="femail">femail</lable>
+   <input type ="radio" name="Gender" id="femail"> <br> 
+
+
+   <!--fieldset tag -->  <!--legend tag-->
+     <fieldset>
+      <legend> personal information </legend>
+    First Name:<input type="text">
+     <br></br>
+    last Name :<input type="text">
+     <br></br>
+    mobile-no:<input type="text"> </fieldset> <br>
+     
+    <!--link tag -->
+    <a href="https://youtu.be/it1rTvBcfRg"target="blank">html  </a> 
+    <a href="https://youtu.be/f3vHA0qeOCI"target="blank">Motu Patlu  </a> 
+    <a hrf="https://www.youtube.com/watch?v=10V27fS66FU"target="blank">   </a> 
+   <br></br>
+
+    <!--main tag  and mark tag -->
+  <main>
+    <h1>  html </h1>
+   <section> <mark> hyper text markup language </mark>and is the standard markup language 
+    of the wave it is used to create  website ; </section> 
+      
+     <!---menu tag option tag -->
+ <p> which country do you belong to? <br> 
+      name="country"size="4">
+      <option value="india" selected> india
+      <option value="pakistan" selected> pakistan
+      <option value="Nepal" selected> Nepal
+     <option value="Bangladesh" selected> Bangladesh </option>
+    <br>
+
+ <!--meta tag -->
+    <meta charset="UTF-8">
+    <meta name="description" content="google">
+    <meta name="keyboard" content="graphics,web,audio,video">
+    <meta name="author" content="priyanshu gupta">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <!--<meta http-equiv="refresh" content="5; URL= http://www.google.com"> <br> 
+
+    <!-nav tag -->
+    <nav>
+      <a href="#">Home</a> / 
+      <a href="#">Gallery</a> /
+      <a href="#">services</a> /
+      <a href="#">contact</a> 
+    </nav> <br>
+
+  <!--selact optgroup; option -->
+  <select>
+    <optgroup label="dell Laptop">
+    <option>Dell Laptop I3</option>
+    <option>Dell Laptop I5</option>
+    <option>Dell Laptop I7</option>
+    </optgroup>
+    <optgroup label="Hp Laptop">
+    <option>Hp Laptop I3</option>
+   <option>HpLaptop I5</option>
+    <option>Hp Laptop I7</option>
+    </optgroup> </select>
+   <br>
+ 
+<!--image tag-->
+  <picture>
+    <source media="(main-width:474px)" srcset="photoh.jpg">
+    <source media="(main-width:378px)" srcset="photo.jpg">
+    <img src="C:\Users\priya\OneDrive\Pictures\photo.jpg "height="100px" width="150px"/>
+  </picture> <br>
+
+   <!--output tag--->
+   <h1>output tag</h1>
+    <form oninput="sum.value=parseInt(x.value)+parseInt(y.value)">
+    <input type="range" id="x" value="15"> <br>
+    + <br>
+    <input type="number" id="y" value="10"> <br>
+    = <br>
+    <output name ="sum" for="x y"></output>
+    
+     <!--order and unorderd list-->
+ <h2>Fruits</h2>
+   <ol> 
+    <li>Apple</li>
+   <li>Mango</li>
+   <li>Banana</li>
+    <li>Orange</li>
+ </ol>
+  <h2>Flowers</h2>
+  <ul>
+    <li>suneflower</li>
+    <li>Rose</li>
+    <li>Lotus</li>
+  </ul>
+    <!--pre tag -->
+  <pre>
+    html is the hyper text markup language
+   it is use to create website 
+   we use html tags,
+   html is use for diffineding lagout page
+  </pre> 
+</form>
+</body>
+</html>

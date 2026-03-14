@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Anniversary</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(-45deg,#ff9a9e,#fad0c4,#fbc2eb,#a6c1ee);
+background-size:400% 400%;
+animation:bg 8s infinite alternate;
+overflow:hidden;
+}
+
+@keyframes bg{
+0%{background-position:left;}
+100%{background-position:right;}
+}
+
+/* Status Box */
+
+.status{
+width:300px;
+height:520px;
+background:white;
+border-radius:25px;
+overflow:hidden;
+text-align:center;
+box-shadow:0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Image */
+
+.status img{
+width:100%;
+height:260px;
+object-fit:cover;
+}
+
+/* Text Area */
+
+.text{
+padding:15px;
+}
+
+h1{
+font-size:26px;
+background: linear-gradient(45deg,#ff416c,#ff4b2b);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.gold{
+color:gold;
+font-weight:600;
+margin-top:5px;
+}
+
+/* Typing */
+
+.typing{
+overflow:hidden;
+white-space:nowrap;
+border-right:2px solid;
+width:0;
+margin:auto;
+animation:typing 4s steps(40,end) forwards,blink .8s infinite;
+}
+
+@keyframes typing{
+from{width:0}
+to{width:100%}
+}
+
+@keyframes blink{
+50%{border-color:transparent}
+}
+
+/* Floating hearts */
+
+.heart{
+position:absolute;
+font-size:22px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh);opacity:0;}
+50%{opacity:1;}
+100%{transform:translateY(-10vh);opacity:0;}
+}
+
+/* Cake */
+
+.cake{
+font-size:35px;
+margin-top:10px;
+animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-8px);}
+}
+
+button{
+margin-top:10px;
+padding:10px 20px;
+border:none;
+border-radius:20px;
+background:linear-gradient(45deg,#ff416c,#ff4b2b);
+color:white;
+font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="heart" style="left:10%">❤️</div>
+<div class="heart" style="left:40%">💖</div>
+<div class="heart" style="left:70%">💗</div>
+
+<div class="status">
+
+<img src="C:\Users\priya\Downloads\di photo.jpeg">
+
+<div class="text">
+
+<h1>Happy Anniversary ❤️</h1>
+<p class="gold">Happy 5th Anniversary, Di & Jiju</p>
+
+<p class="gold typing">Wishing you love, joy <br>
+   and many beautiful years together.</p>
+   
+<p><i>May your bond grow stronger with each passing year.</i></p>
+
+<button onclick="playMusic()">Play Music 🎵</button>
+
+</div>
+</div>
+
+<audio id="music">
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+</audio>
+
+<script>
+
+function playMusic(){
+document.getElementById("music").play();
+alert("Happy Anniversary Di & Jiju ❤️");
+}
+
+</script>
+
+</body>
+</html>
